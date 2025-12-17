@@ -1,0 +1,56 @@
+{
+    "PlayerBehaviour": {
+        "checkpoints": [
+            {
+                "steps": 499969,
+                "file_path": "results\\playerTraining16\\PlayerBehaviour\\PlayerBehaviour-499969.onnx",
+                "reward": null,
+                "creation_time": 1749312290.263679,
+                "auxillary_file_paths": [
+                    "results\\playerTraining16\\PlayerBehaviour\\PlayerBehaviour-499969.pt"
+                ]
+            },
+            {
+                "steps": 999995,
+                "file_path": "results\\playerTraining16\\PlayerBehaviour\\PlayerBehaviour-999995.onnx",
+                "reward": null,
+                "creation_time": 1749323855.9739282,
+                "auxillary_file_paths": [
+                    "results\\playerTraining16\\PlayerBehaviour\\PlayerBehaviour-999995.pt"
+                ]
+            },
+            {
+                "steps": 1499957,
+                "file_path": "results\\playerTraining16\\PlayerBehaviour\\PlayerBehaviour-1499957.onnx",
+                "reward": null,
+                "creation_time": 1749338730.1963198,
+                "auxillary_file_paths": [
+                    "results\\playerTraining16\\PlayerBehaviour\\PlayerBehaviour-1499957.pt"
+                ]
+            },
+            {
+                "steps": 1740422,
+                "file_path": "results\\playerTraining16\\PlayerBehaviour\\PlayerBehaviour-1740422.onnx",
+                "reward": 1.265999935567379,
+                "creation_time": 1749346907.8205743,
+                "auxillary_file_paths": [
+                    "results\\playerTraining16\\PlayerBehaviour\\PlayerBehaviour-1740422.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1740422,
+            "file_path": "results\\playerTraining16\\PlayerBehaviour.onnx",
+            "reward": 1.265999935567379,
+            "creation_time": 1749346907.8205743,
+            "auxillary_file_paths": [
+                "results\\playerTraining16\\PlayerBehaviour\\PlayerBehaviour-1740422.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.7.1+cpu"
+    }
+}

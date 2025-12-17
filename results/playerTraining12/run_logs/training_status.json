@@ -1,0 +1,29 @@
+{
+    "PlayerBehaviour": {
+        "checkpoints": [
+            {
+                "steps": 7525,
+                "file_path": "results\\playerTraining12\\PlayerBehaviour\\PlayerBehaviour-7525.onnx",
+                "reward": -0.36800000071525574,
+                "creation_time": 1749304715.4476016,
+                "auxillary_file_paths": [
+                    "results\\playerTraining12\\PlayerBehaviour\\PlayerBehaviour-7525.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 7525,
+            "file_path": "results\\playerTraining12\\PlayerBehaviour.onnx",
+            "reward": -0.36800000071525574,
+            "creation_time": 1749304715.4476016,
+            "auxillary_file_paths": [
+                "results\\playerTraining12\\PlayerBehaviour\\PlayerBehaviour-7525.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.7.1+cpu"
+    }
+}

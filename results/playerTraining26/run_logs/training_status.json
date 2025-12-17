@@ -1,0 +1,65 @@
+{
+    "PlayerBehaviour": {
+        "checkpoints": [
+            {
+                "steps": 8499975,
+                "file_path": "results\\playerTraining26\\PlayerBehaviour\\PlayerBehaviour-8499975.onnx",
+                "reward": 6.785399907827378,
+                "creation_time": 1749431065.49275,
+                "auxillary_file_paths": [
+                    "results\\playerTraining26\\PlayerBehaviour\\PlayerBehaviour-8499975.pt"
+                ]
+            },
+            {
+                "steps": 8999941,
+                "file_path": "results\\playerTraining26\\PlayerBehaviour\\PlayerBehaviour-8999941.onnx",
+                "reward": 5.519999864200751,
+                "creation_time": 1749433893.6161566,
+                "auxillary_file_paths": [
+                    "results\\playerTraining26\\PlayerBehaviour\\PlayerBehaviour-8999941.pt"
+                ]
+            },
+            {
+                "steps": 9499966,
+                "file_path": "results\\playerTraining26\\PlayerBehaviour\\PlayerBehaviour-9499966.onnx",
+                "reward": 0.7008748832158744,
+                "creation_time": 1749436722.6581697,
+                "auxillary_file_paths": [
+                    "results\\playerTraining26\\PlayerBehaviour\\PlayerBehaviour-9499966.pt"
+                ]
+            },
+            {
+                "steps": 9999967,
+                "file_path": "results\\playerTraining26\\PlayerBehaviour\\PlayerBehaviour-9999967.onnx",
+                "reward": 9.47249948978424,
+                "creation_time": 1749439550.301843,
+                "auxillary_file_paths": [
+                    "results\\playerTraining26\\PlayerBehaviour\\PlayerBehaviour-9999967.pt"
+                ]
+            },
+            {
+                "steps": 10000031,
+                "file_path": "results\\playerTraining26\\PlayerBehaviour\\PlayerBehaviour-10000031.onnx",
+                "reward": 9.47249948978424,
+                "creation_time": 1749439550.370077,
+                "auxillary_file_paths": [
+                    "results\\playerTraining26\\PlayerBehaviour\\PlayerBehaviour-10000031.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 10000031,
+            "file_path": "results\\playerTraining26\\PlayerBehaviour.onnx",
+            "reward": 9.47249948978424,
+            "creation_time": 1749439550.370077,
+            "auxillary_file_paths": [
+                "results\\playerTraining26\\PlayerBehaviour\\PlayerBehaviour-10000031.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.7.1+cpu"
+    }
+}
